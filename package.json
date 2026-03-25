@@ -1,0 +1,12 @@
+{
+  "name": "zenith-terminal-proxy",
+  "version": "1.0.0",
+  "description": "Proxy server for Zenith Terminal — fetches Yahoo Finance data",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
